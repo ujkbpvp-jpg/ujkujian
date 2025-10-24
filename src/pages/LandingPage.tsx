@@ -4,7 +4,7 @@ import React from 'react';
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Leaf, Bottle, ShoppingBag, Recycle } from 'lucide-react';
+import { Leaf, Milk, ShoppingBag, Recycle } from 'lucide-react';
 import { MadeWithDyad } from "@/components/made-with-dyad";
 
 const LandingPage = () => {
@@ -47,7 +47,7 @@ const LandingPage = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Card className="p-6 flex flex-col items-center text-center shadow-md hover:shadow-lg transition-shadow duration-300 bg-white rounded-lg">
               <CardHeader className="p-0 mb-4">
-                <Bottle className="w-12 h-12 text-green-600 mb-2" />
+                <Milk className="w-12 h-12 text-green-600 mb-2" />
                 <CardTitle className="text-xl font-semibold text-green-800">
                   Kurangi Plastik Sekali Pakai
                 </CardTitle>
