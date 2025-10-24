@@ -18,9 +18,6 @@ const LandingPage = () => {
         <p className="text-lg md:text-xl text-gray-700 mb-8 max-w-2xl">
           Temukan cara sederhana untuk mengurangi jejak karbon Anda dan berkontribusi pada planet yang lebih sehat.
         </p>
-        <Button className="bg-green-600 hover:bg-green-700 text-white px-8 py-6 text-lg rounded-full shadow-lg transition-all duration-300">
-          Pelajari Langkah Pertama
-        </Button>
       </section>
 
       {/* Bagian Edukasi (Apa & Mengapa) */}
