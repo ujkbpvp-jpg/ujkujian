@@ -82,28 +82,6 @@ const LandingPage = () => {
         </div>
       </section>
 
-      {/* Bagian CTA Akhir (Newsletter) */}
-      <section className="py-16 md:py-24 bg-white px-4">
-        <div className="container mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-green-800 mb-8">
-            Gabung Gerakan Kami
-          </h2>
-          <p className="text-lg text-gray-700 mb-8">
-            Dapatkan tips mingguan dan berita seputar gaya hidup berkelanjutan langsung ke email Anda.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Input
-              type="email"
-              placeholder="Masukkan email Anda"
-              className="max-w-sm w-full p-3 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500 text-gray-700"
-            />
-            <Button className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-md shadow-md transition-all duration-300">
-              Daftar Sekarang
-            </Button>
-          </div>
-        </div>
-      </section>
-
       {/* Footer */}
       <footer className="py-8 bg-gray-800 text-white text-center text-sm">
         <p>&copy; 2024 Hidup Minim Sampah. Semua Hak Dilindungi.</p>
